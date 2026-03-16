@@ -1,0 +1,250 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>America Hotel</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+position:relative;
+}
+
+/* FUNDO ANIMADO */
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:-100%;
+width:200%;
+height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,0,0,0.15),transparent);
+animation:luz 6s linear infinite;
+z-index:-1;
+}
+
+@keyframes luz{
+0%{left:-100%}
+100%{left:100%}
+}
+
+/* TOPO */
+
+header{
+background:black;
+padding:35px;
+text-align:center;
+box-shadow:0 10px 30px black;
+}
+
+header h1{
+font-size:55px;
+color:#ff1a1a;
+letter-spacing:6px;
+text-shadow:0 0 10px red,0 0 20px red,0 0 40px red;
+animation:glow 2s infinite alternate;
+}
+
+/* MENU */
+
+.menu{
+display:flex;
+justify-content:center;
+gap:40px;
+background:#111;
+padding:15px;
+}
+
+/* HERO */
+
+.hero{
+padding:60px 20px;
+text-align:center;
+}
+
+.hero h2{
+font-size:42px;
+color:#ff2a2a;
+margin-bottom:15px;
+text-shadow:0 0 15px red;
+}
+
+.hero p{
+color:#ccc;
+margin-bottom:20px;
+font-size:18px;
+}
+
+/* TELEFONE */
+
+.telefone{
+font-size:22px;
+margin-top:15px;
+}
+
+.telefone a{
+color:#25d366;
+text-decoration:none;
+font-weight:bold;
+}
+
+.telefone a:hover{
+text-decoration:underline;
+}
+
+/* ENDEREÇO */
+
+.endereco{
+margin-top:25px;
+color:#ccc;
+line-height:28px;
+font-size:18px;
+}
+
+/* MAPA */
+
+.mapa{
+margin-top:40px;
+display:flex;
+justify-content:center;
+}
+
+.mapa iframe{
+width:90%;
+max-width:900px;
+height:350px;
+border:none;
+border-radius:10px;
+box-shadow:0 10px 25px black;
+}
+
+/* BOTÃO WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25d366;
+color:white;
+padding:15px 22px;
+border-radius:40px;
+font-size:18px;
+text-decoration:none;
+display:flex;
+align-items:center;
+gap:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+transition:0.3s;
+animation:pulse 2s infinite;
+}
+
+.whatsapp:hover{
+transform:scale(1.1);
+background:#1ebe5d;
+}
+
+.whatsapp .icone{
+font-size:22px;
+}
+
+.whatsapp .texto{
+font-weight:bold;
+}
+
+/* RODAPÉ */
+
+footer{
+background:black;
+padding:25px;
+text-align:center;
+color:#888;
+margin-top:40px;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes glow{
+from{ text-shadow:0 0 10px red; }
+to{ text-shadow:0 0 30px red,0 0 60px red; }
+}
+
+@keyframes pulse{
+0%{transform:scale(1)}
+50%{transform:scale(1.12)}
+100%{transform:scale(1)}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>AMERICA HOTEL</h1>
+</header>
+
+<div class="menu"></div>
+
+<section class="hero">
+
+<h2>Hospedagem com Conforto</h2>
+
+<p>O melhor lugar para descansar em Jacareí</p>
+
+<div class="telefone">
+📱 WhatsApp:  
+<a href="https://wa.me/5512988491946?text=Olá%2C%20gostaria%20de%20informações%20sobre%20hospedagem%20no%20America%20Hotel." target="_blank">
+(12) 98849-1946
+</a>
+</div>
+
+<div class="endereco">
+
+📍 Endereço:<br><br>
+
+Av. Capitão Joaquim Pinheiro do Prado, 209<br>
+Centro – Jacareí<br>
+CEP 12327-160
+
+</div>
+
+<div class="mapa">
+
+<iframe 
+src="https://www.google.com/maps?q=Av.%20Capitão%20Joaquim%20Pinheiro%20do%20Prado%20209%20Jacareí&output=embed">
+</iframe>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 America Hotel – Todos os direitos reservados
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/5512988491946?text=Olá%2C%20gostaria%20de%20informações%20sobre%20hospedagem%20no%20America%20Hotel."
+target="_blank">
+
+<span class="icone">💬</span>
+<span class="texto">WhatsApp</span>
+
+</a>
+
+</body>
+</html>
+```
